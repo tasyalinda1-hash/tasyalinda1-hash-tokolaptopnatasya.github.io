@@ -1,0 +1,2483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natasyastore- Toko Laptop Terpercaya</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+           
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+        }
+
+        .logo-text {
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .logo-text:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+        }
+
+        .phone-number {
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .phone-number:hover {
+            color: #ffd700;
+        }
+
+        .visitor-counter {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .sales-counter {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: white;
+            font-weight: bold;
+        }
+
+        .contact-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 1px solid white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-left: 1rem;
+            transition: all 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: rgba(255,255,255,0.3);
+            color: #ffd700;
+        }
+
+        /* Cart Icon */
+        .cart-icon {
+            position: relative;
+            cursor: pointer;
+            color: white;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .cart-icon:hover {
+            color: #ffd700;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Products Section */
+        .products {
+            padding: 4rem 0;
+            background: #f9f9f9;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .product-image:hover {
+            opacity: 0.9;
+        }
+
+        .change-image-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(255,255,255,0.9);
+            border: none;
+            padding: 8px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: all 0.3s;
+        }
+
+        .change-image-btn:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .product-specs {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-description-short {
+            color: #555;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+            font-style: italic;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-sales {
+            font-size: 0.9rem;
+            color: #27ae60;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .buy-btn {
+            width: 100%;
+            padding: 12px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #764ba2;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 15px;
+            background: #f9f9f9;
+            transition: all 0.3s;
+        }
+
+        .contact-card:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .contact-card i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+
+        .contact-card:hover i {
+            color: white;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-card a {
+            color: inherit;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Modal Contact Styles */
+        .modal-card {
+            background-color: white;
+            margin: 15% auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .close-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .close-btn:hover {
+            background: #764ba2;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .social-links {
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #667eea;
+        }
+
+        /* Modal untuk ganti gambar */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 15% auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 500px;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        .image-input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-info span {
+                display: none;
+            }
+        }
+
+        /* Cart Modal Styles */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            overflow-y: auto;
+        }
+
+        .cart-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 15px;
+        }
+
+        .cart-header h2 {
+            color: #667eea;
+        }
+
+        .close-cart {
+            font-size: 28px;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .close-cart:hover {
+            color: #333;
+        }
+
+        .cart-items {
+            max-height: 400px;
+            overflow-y: auto;
+            margin-bottom: 20px;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #f9f9f9;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .cart-item-info {
+            flex-grow: 1;
+        }
+
+        .cart-item-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .cart-item-price {
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .cart-item-qty {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0 15px;
+        }
+
+        .qty-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .qty-btn:hover {
+            background: #764ba2;
+        }
+
+        .remove-btn {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .remove-btn:hover {
+            background: #ee5a52;
+        }
+
+        .cart-empty {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .cart-total {
+            background: #667eea;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .cart-total-amount {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 15px;
+            background: white;
+            color: #667eea;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .checkout-btn:hover {
+            background: #f0f0f0;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Payment Modal Styles */
+        .payment-modal {
+            display: none;
+            position: fixed;
+            z-index: 2001;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            overflow-y: auto;
+        }
+
+        .payment-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        .payment-title {
+            color: #667eea;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .payment-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .payment-method {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .payment-method:hover {
+            border-color: #667eea;
+            background: #f9f9f9;
+        }
+
+        .payment-method.active {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+
+        .payment-method input[type="radio"] {
+            margin-right: 15px;
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .payment-method-info {
+            flex-grow: 1;
+        }
+
+        .payment-method-name {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 3px;
+        }
+
+        .payment-method-desc {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .payment-method-icon {
+            font-size: 1.8rem;
+            margin-right: 15px;
+            color: #667eea;
+        }
+
+        .payment-summary {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .payment-summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            color: #666;
+        }
+
+        .payment-summary-total {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2rem;
+            padding-top: 10px;
+            border-top: 2px solid #ddd;
+        }
+
+        .confirm-payment-btn {
+            width: 100%;
+            padding: 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+            margin-bottom: 10px;
+        }
+
+        .confirm-payment-btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .cancel-payment-btn {
+            width: 100%;
+            padding: 12px;
+            background: #f0f0f0;
+            color: #666;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .cancel-payment-btn:hover {
+            background: #e0e0e0;
+        }
+
+        /* Description Modal Styles */
+        .description-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            overflow-y: auto;
+        }
+
+        .description-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .description-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 15px;
+        }
+
+        .description-header h2 {
+            color: #667eea;
+        }
+
+        .close-description {
+            font-size: 28px;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .close-description:hover {
+            color: #333;
+        }
+
+        .product-full-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .product-specs-full {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .specs-item {
+            display: flex;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .specs-item:last-child {
+            border-bottom: none;
+        }
+
+        .specs-label {
+            font-weight: bold;
+            color: #667eea;
+            width: 150px;
+        }
+
+        .specs-value {
+            color: #333;
+            flex-grow: 1;
+        }
+
+        .product-description {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .product-price-full {
+            font-size: 2rem;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .description-action-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .desc-action-btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .desc-cart-btn {
+            background: #667eea;
+            color: white;
+        }
+
+        .desc-cart-btn:hover {
+            background: #764ba2;
+        }
+
+        .desc-close-btn {
+            background: #f0f0f0;
+            color: #666;
+        }
+
+        .desc-close-btn:hover {
+            background: #e0e0e0;
+        }
+
+        /* Rating and Reviews Styles */
+        .rating-reviews-section {
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            margin-top: 20px;
+        }
+
+        .rating-reviews-section h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .rating-display {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stars {
+            display: flex;
+            gap: 2px;
+        }
+
+        .stars i {
+            color: #ffd700;
+            font-size: 1.2rem;
+        }
+
+        .stars .fas {
+            color: #ffd700;
+        }
+
+        .stars .far {
+            color: #ddd;
+        }
+
+        .rating-text {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .reviews-list {
+            max-height: 200px;
+            overflow-y: auto;
+            margin-bottom: 20px;
+        }
+
+        .review-item {
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+
+        .review-rating {
+            color: #ffd700;
+        }
+
+        .review-date {
+            color: #999;
+            font-size: 0.8rem;
+        }
+
+        .review-text {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .add-review-section {
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        .add-review-section h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .rating-input {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .stars-input {
+            display: flex;
+            gap: 2px;
+        }
+
+        .stars-input i {
+            color: #ddd;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .stars-input i:hover,
+        .stars-input i.active {
+            color: #ffd700;
+        }
+
+        #reviewText {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            resize: vertical;
+        }
+
+        .submit-review-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .submit-review-btn:hover {
+            background: #764ba2;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group input[type="text"],
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 0.95rem;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .form-buttons button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .save-btn {
+            background: #667eea;
+            color: white;
+        }
+
+        .save-btn:hover {
+            background: #764ba2;
+        }
+
+        .cancel-btn {
+            background: #f0f0f0;
+            color: #666;
+        }
+
+        .cancel-btn:hover {
+            background: #e0e0e0;
+        }
+
+        /* Contact Links Styling */
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.1);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .contact-link:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="c:\Users\NATASYA\Downloads\WhatsApp Image 2026-04-28 at 14.10.21.jpeg" alt="Logo" id="logoImg">
+                    <span class="logo-text" id="storeName">Toko Laptop Natasya</span>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+
+                <div class="contact-info">
+                    <div class = "alamat">
+                        <p>
+                            ALamat
+                        </p>
+                    </div>
+                    <a href="tel:+6285843446725" class="phone-number">
+                        <i class="fas fa-phone"></i>
+                        <span>0858-4344-6725</span>
+                    </a>
+                    <div class="visitor-counter">
+                        <i class="fas fa-eye"></i>
+                        <span id="visitorCount">0</span> Pengunjung
+                    </div>
+                    <div class="sales-counter">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span id="totalSales">0</span> Terjual
+                    </div>
+                    <div class="cart-icon" onclick="openCart()">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                    <button class="btn contact-btn" onclick="openContact()">Hubungi Kami</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Selamat Datang di Toko Laptop Natasya</h1>
+            <p>Terpercaya dengan Harga Terbaik</p>
+            <a href="#products" class="btn">Lihat Produk</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Produk Unggulan</h2>
+            
+            <div class="product-grid">
+                 <!-- Product 36 - USB Wired Mouse -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/41ZuW4QIuBL._AC_UF894,1000_QL80_.jpg" alt="USB Wired Mouse" class="product-image" id="img30" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img30')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Mouse USB Wired Optical</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Sensor Optical (800 DPI) | Interface USB Type-A | Kabel 1.5m | Desain Ergonomis Contoured | Berat 85g | Kompatibel Windows/Mac/Linux | Plug & Play (Tidak Perlu Driver)</p>
+                        <p class="product-description-short">Mouse USB wired dengan sensor optical yang akurat dan desain ergonomis. Cocok untuk kantor dan pelajar dengan harga terjangkau. Plug and Play, tidak perlu driver tambahan.</p>
+                        <div class="product-price">Rp 50.000</div>
+                        <div class="product-sales" id="sales-MouseUSBWiredOptical">0 Terjual</div>
+                        <button class="buy-btn" onclick="viewDescription('Mouse USB Wired Optical', 'https://m.media-amazon.com/images/I/41ZuW4QIuBL._AC_UF894,1000_QL80_.jpg', 'Mouse USB wired dengan sensor optical yang akurat dan desain ergonomis. Cocok untuk kantor dan pelajar dengan harga terjangkau. Plug and Play, tidak perlu driver tambahan.', {dpi: 'Fixed 800 DPI', sensor: 'Optical', port: 'USB Type-A', kabel: '1.5 meter', berat: '85g', kompatibel: 'Windows/Mac/Linux', desain: 'Ergonomic Contoured'}, 50000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Mouse USB Wired Optical', 50000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 35 - Budget Mouse Wireless -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://sabrent.com/cdn/shop/products/EyPImL59Siut9sn3BJFe_MS-WSML-Main_2048x.jpg?v=1635798065" alt="Budget Mouse" class="product-image" id="img29" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img29')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Mouse Wireless Budget 2.4GHz</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> DPI Tetap 1600 | Koneksi Wireless 2.4GHz | Sensor Optical | 3 Buttons Standard | Berat Ringan 60g | Battery Tahan 18 Bulan | Desain Compact dan Portable</p>
+                        <p class="product-description-short">Mouse wireless budget-friendly yang cocok untuk penggunaan sehari-hari. Desain ringan dan compact, perfect untuk travel dengan baterai tahan lama hingga 18 bulan.</p>
+                        <div class="product-price">Rp 59.000</div>
+                        <div class="product-sales" id="sales-MouseWirelessBudget24GHz">0 Terjual</div>
+                        <button class="buy-btn" onclick="viewDescription('Mouse Wireless Budget 2.4GHz', 'https://sabrent.com/cdn/shop/products/EyPImL59Siut9sn3BJFe_MS-WSML-Main_2048x.jpg?v=1635798065', 'Mouse wireless budget-friendly yang cocok untuk penggunaan sehari-hari. Desain ringan dan compact, perfect untuk travel dengan baterai tahan lama hingga 18 bulan.', {dpi: 'Fixed 1600 DPI', sensor: 'Optical', port: '2.4GHz Wireless', berat: '60g', battery: '18 bulan', buttons: '3 Buttons', keunggulan: 'Sangat Affordable'}, 59000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Mouse Wireless Budget 2.4GHz', 59000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 37 - Kabel USB-C -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/71Ova6nqOBL._AC_UF894,1000_QL80_.jpg" alt="Kabel USB-C" class="product-image" id="img21" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img21')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Kabel USB-C 2m Premium</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Panjang 2 meter | Power Output 100W | Kecepatan Data 480Mbps | Material Braided Nylon (Tahan Lama) | Kompatibel Semua Perangkat USB-C | Support Fast Charging</p>
+                        <p class="product-description-short">Kabel USB-C berkualitas premium dengan coating braided nylon yang tahan lama. Support fast charging hingga 100W dengan kompatibilitas universal.</p>
+                        <div class="product-price">Rp 89.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Kabel USB-C 2m Premium', 'https://m.media-amazon.com/images/I/71Ova6nqOBL._AC_UF894,1000_QL80_.jpg', 'Kabel USB-C berkualitas premium dengan coating braided nylon yang tahan lama. Support fast charging hingga 100W dengan kompatibilitas universal.', {panjang: '2 meter', power: '100W', material: 'Braided Nylon', kecepatan: '480Mbps', kompatibel: 'Semua USB-C Device'}, 89000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Kabel USB-C 2m Premium', 89000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 33 - Silicone Keyboard Portable -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://ae01.alicdn.com/kf/Hf5366da149444105a6a829c6f879c200f.jpg" alt="Portable Silicone Keyboard" class="product-image" id="img27" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img27')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Keyboard Silikon Portable Lipat</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Material Silikon TPU Fleksibel | Koneksi Bluetooth 5.0 | Ukuran Lipat 190mm x 80mm | Berat Hanya 135g | Battery 40 Jam | Tahan Air (Waterproof) | Kompatibel iOS/Android/Windows</p>
+                        <p class="product-description-short">Keyboard silikon yang dapat dilipat ideal untuk portabilitas maksimal. Tahan air dan fleksibel, sempurna untuk traveler dan mobile worker. Tersedia dengan koneksi Bluetooth untuk kemudahan pairing.</p>
+                        <div class="product-price">Rp 129.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Keyboard Silikon Portable Lipat', 'https://ae01.alicdn.com/kf/Hf5366da149444105a6a829c6f879c200f.jpg', 'Keyboard silikon yang dapat dilipat ideal untuk portabilitas maksimal. Tahan air dan fleksibel, sempurna untuk traveler dan mobile worker. Tersedia dengan koneksi Bluetooth untuk kemudahan pairing.', {material: 'Silikon TPU', koneksi: 'Bluetooth 5.0', ukuran_lipat: '190mm x 80mm', berat: '135g', battery: '40 jam', kompatibel: 'iOS/Android/Windows'}, 129000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Keyboard Silikon Portable Lipat', 129000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 38 - Screen Protector -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images-na.ssl-images-amazon.com/images/I/51yn+7f2DXL.jpg" alt="Screen Protector" class="product-image" id="img24" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img24')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Screen Protector Anti Glare 15.6"</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Ukuran 15.6 inch | Material Tempered Glass | Kekerasan 9H | Transparansi 99% | Anti Blue Light Filter | Anti Glare Protection | Mudah Dipasang</p>
+                        <p class="product-description-short">Protector layar anti glare untuk mengurangi kelelahan mata saat bekerja lama. Melindungi screen dari goresan dengan transparency maksimal.</p>
+                        <div class="product-price">Rp 139.000</div>
+                        <button class="buy-btn" onclick="viewDescription ('Screen Protector Anti Glare 15.6 "' , ' https://images-na.ssl-images-amazon.com/images/I/51yn+7f2DXL.jpg ', ' Protector layar anti glare untuk mengurangi kelelahan mata saat bekerja lama. Melindungi screen dari goresan dengan transparency maksimal.', {ukuran: ' 15.6 inch', fitur: ' Anti Glare & Blue Light ', material: ' Tempered Glass ', clarity: ' 99% Transparency', hardness: ' 9H' }, 139000 )"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart ('Screen Protector Anti Glare 15.6\"', 139000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                 <!-- Product 32 - Silicone Keyboard -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://s.alicdn.com/@sc04/kf/H5553c0283d0f4a56b56ae4f20b2f82c3i/Factory-Price-14-RGB-Backlight-SOLAKAKA-SK90-Tri-mode-90-Keys-Wireless-Silicone-Keyboard.jpg_300x300.jpg" alt="Silicone Keyboard" class="product-image" id="img26" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img26')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Keyboard Silikon Wireless RGB</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Material Silikon Food Grade | Waterproof IP67 (Tahan Air) | RGB Backlight Customizable | Koneksi Wireless 2.4GHz Stabil | Battery 60 Jam | Kompatibel Windows/Mac/Android</p>
+                        <p class="product-description-short">Keyboard silikon berkualitas tinggi dengan desain waterproof yang mudah dibersihkan. Dilengkapi RGB backlight yang dapat disesuaikan dan koneksi wireless 2.4GHz yang stabil.</p>
+                        <div class="product-price">Rp 149.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Keyboard Silikon Wireless RGB', 'https://s.alicdn.com/@sc04/kf/H5553c0283d0f4a56b56ae4f20b2f82c3i/Factory-Price-14-RGB-Backlight-SOLAKAKA-SK90-Tri-mode-90-Keys-Wireless-Silicone-Keyboard.jpg_300x300.jpg', 'Keyboard silikon berkualitas tinggi dengan desain waterproof yang mudah dibersihkan. Dilengkapi RGB backlight yang dapat disesuaikan dan koneksi wireless 2.4GHz yang stabil.', {material: 'Silikon Food Grade', koneksi: 'Wireless 2.4GHz', battery: '60 jam', lighting: 'RGB Customizable', keuletan: 'Waterproof IP67', kompatibel: 'Windows/Mac/Android'}, 149000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Keyboard Silikon Wireless RGB', 149000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 9 - Charger USB-C 65W -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://ventiontech.com/cdn/shop/files/1_eae3489e-d995-4ecd-a3f6-a2b97d0927e9.jpg?v=1706595195" alt="Charger 65W" class="product-image" id="img19" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img19')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Charger USB-C PD 65W</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Power Output 65W | Port USB-C | Protokol Power Delivery 3.0 | Desain Ultra Compact | Input 100-240V AC | Sertifikasi Keamanan Internasional | Travel-Friendly</p>
+                        <p class="product-description-short">Charger USB-C dengan teknologi fast charging untuk laptop dan smartphone. Compact dan travel-friendly dengan sertifikasi keamanan internasional.</p>
+                        <div class="product-price">Rp 159.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Charger USB-C PD 65W', 'https://ventiontech.com/cdn/shop/files/1_eae3489e-d995-4ecd-a3f6-a2b97d0927e9.jpg?v=1706595195', 'Charger USB-C dengan teknologi fast charging untuk laptop dan smartphone. Compact dan travel-friendly dengan sertifikasi keamanan internasional.', {power: '65W', port: 'USB-C', protocol: 'Power Delivery 3.0', size: 'Ultra Compact', input: '100-240V'}, 159000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Charger USB-C PD 65W', 159000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 10 - Cooling Pad RGB -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/71l8gxS0tIL._AC_UF1000,1000_QL80_.jpg" alt="Cooling Pad" class="product-image" id="img23" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img23')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Cooling Pad Gaming RGB</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> 4 Cooling Fans Berkinerja Tinggi | RGB LED Lighting | Power USB | Kompatibel Universal 14-17 inch | Material Aluminum Berkualitas | Adjustable Stand | Hemat Energi</p>
+                        <p class="product-description-short">Cooling pad dengan 4 fan untuk menjaga suhu laptop optimal saat gaming. Dilengkapi RGB lighting yang dapat diatur dan adjustable stand.</p>
+                        <div class="product-price">Rp 199.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Cooling Pad Gaming RGB', 'https://m.media-amazon.com/images/I/71l8gxS0tIL._AC_UF1000,1000_QL80_.jpg', 'Cooling pad dengan 4 fan untuk menjaga suhu laptop optimal saat gaming. Dilengkapi RGB lighting yang dapat diatur dan adjustable stand.', {fan: '4 Cooling Fans', port: 'USB Power', lighting: 'RGB LED', ukuran: 'Universal 14-17\"', material: ' Aluminum '}, 199000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart ('Cooling Pad Gaming RGB', 199000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 11 - Power Bank 20000mAh -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/164850618037491a84aa9137d7bb8bf3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&t=555f072d&ps=933b5bde&shp=a3510d86&shcp=6ce186a1&idc=useast5&from=2739998086" alt="Power Bank" class="product-image" id="img22" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage(' img22')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Power Bank 20000mAh USB-C</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Kapasitas 20000mAh | Port USB-C Input/Output | LED Digital Display | Input Micro USB/USB-C | Berat 360g | Fast Charging Support | Compact Design</p>
+                        <p class="product-description-short">Power bank dengan kapasitas 20000mAh untuk charging laptop berkali-kali. LED display untuk monitoring kapasitas real-time dan desain compact.</p>
+                        <div class="product-price">Rp 279.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Power Bank 20000mAh USB-C', 'https://p16-oec-general.ttcdn-us.com/tos-maliva-i-o3syd03w52-us/164850618037491a84aa9137d7bb8bf3~tplv-fhlh96nyum-origin-jpeg.jpeg?dr=12178&t=555f072d&ps=933b5bde&shp=a3510d86&shcp=6ce186a1&idc=useast5&from=2739998086', 'Power bank dengan kapasitas 20000mAh untuk charging laptop berkali-kali. LED display untuk monitoring kapasitas real-time dan desain compact.', {kapasitas: '20000mAh', port: 'USB-C In/Out', display: 'LED Digital', input: 'USB-C/Micro USB', weight: '360g'}, 279000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Power Bank 20000mAh USB-C', 279000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 12 - Tas Laptop Premium -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/81KQez15yoL._AC_UF1000,1000_QL80_.jpg" alt="Tas Laptop" class="product-image" id="img17" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img17')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tas Laptop Premium 15.6"</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Kompatibel Laptop 15.6 inch | Material Polyester Water-Resistant | Padding Foam Anti Shock | Multiple Compartments Organizer | Kapasitas 25L | Design Elegan & Professional</p>
+                        <p class="product-description-short">Tas laptop dengan material water-resistant dan padding anti shock. Desain elegan dengan multiple compartments untuk penyimpanan optimal.</p>
+                        <div class="product-price">Rp 299.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Tas Laptop Premium 15.6"', 'https://m.media-amazon.com/images/I/81KQez15yoL._AC_UF1000,1000_QL80_.jpg', ' Tas laptop dengan material water-resistant dan padding anti shock. Desain elegan dengan multiple compartments untuk penyimpanan optimal.', {material: ' Polyester Water-Resistant', ukuran: ' 15.6 inch', padding: ' Foam Anti Shock', kompartemen: ' Multiple Pockets', kapasitas: ' 25L'}, 299000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Tas Laptop Premium 15.6\"', 299000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 34 - Wireless Mouse Pro -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/61744B20AbL.jpg" alt="Wireless Mouse" class="product-image" id="img28" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img28')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Mouse Wireless Pro Gaming</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> DPI Adjustable 100-16000 | Sensor Optical Presisi Tinggi | 6 Programmable Buttons | RGB Lighting Customizable | Koneksi Wireless 2.4GHz | Berat 95g | Battery 30 Jam</p>
+                        <p class="product-description-short">Mouse gaming wireless dengan sensor presisi tinggi hingga 16000 DPI. Desain ergonomis untuk comfort bermain berjam-jam dengan RGB lighting yang dapat dikustomisasi dan 6 programmable buttons.</p>
+                        <div class="product-price">Rp 300.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Mouse Wireless Pro Gaming', 'https://m.media-amazon.com/images/I/61744B20AbL.jpg', 'Mouse gaming wireless dengan sensor presisi tinggi hingga 16000 DPI. Desain ergonomis untuk comfort bermain berjam-jam. Dilengkapi RGB lighting yang dapat dikustomisasi dan 6 programmable buttons.', {dpi: 'Adjustable 100-16000', sensor: 'Optical', port: '2.4GHz Wireless', berat: '95g', battery: '30 jam', buttons: '6 Programmable Buttons', warna: 'Black dengan RGB'}, 300000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Mouse Wireless Pro Gaming', 300000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 13 - Charger USB-C 100W -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://media.startech.com/cms/products/main/2210gcn-wall-charger.main.jpg" alt="Charger 100W" class="product-image" id="img20" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img20')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Charger USB-C PD 100W Dual Port</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Power Output 100W | Dual USB-C Port (Charge 2 Device Sekaligus) | Protokol Power Delivery 3.1 | Multi-Layer Protection | Input 100-240V | Compact & Premium Design</p>
+                        <p class="product-description-short">Charger premium 100W dengan dual port USB-C untuk charging 2 device sekaligus. Dilengkapi teknologi keamanan advanced untuk proteksi maksimal.</p>
+                        <div class="product-price">Rp 349.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Charger USB-C PD 100W Dual Port', 'https://media.startech.com/cms/products/main/2210gcn-wall-charger.main.jpg', 'Charger premium 100W dengan dual port USB-C untuk charging 2 device sekaligus. Dilengkapi teknologi keamanan advanced untuk proteksi maksimal.', {power: '100W', port: 'Dual USB-C', protocol: 'Power Delivery 3.1', keamanan: 'Multi-Layer Protection', input: '100-240V'}, 349000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Charger USB-C PD 100W Dual Port', 349000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 14 - Backpack Laptop -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/71xxjrO3U9L._AC_UF894,1000_QL80_.jpg" alt="Backpack" class="product-image" id="img18" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img18')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Backpack Laptop USB 17"</h3>
+                        <p class="product-specs"><strong>Spesifikasi:</strong> Kompatibel Laptop 17 inch | Material Water-Resistant Polyester | USB Charging Port Built-in | Ergonomic Padded Straps | Kapasitas 32L | Design Modern untuk Profesional & Mahasiswa</p>
+                        <p class="product-description-short">Backpack modern dengan port USB charging built-in dan desain ergonomis. Cocok untuk mahasiswa dan profesional mobile.</p>
+                        <div class="product-price">Rp 399.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Backpack Laptop USB 17\"', 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400', 'Backpack modern dengan port USB charging built-in dan desain ergonomis. Cocok untuk mahasiswa dan profesional mobile.', {material: 'Water-Resistant Polyester', ukuran: '17 inch', usb: 'USB Charging Port', straps: 'Ergonomic Padded', kapasitas: '32L'}, 399000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Backpack Laptop USB 17\"', 399000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 15 - ASUS -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1544731612-de7f96afe55f?w=400" alt="ASUS VivoBook" class="product-image" id="img1" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img1')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">ASUS VivoBook 15 Pro</h3>
+                        <p class="product-specs">Intel i5 | 8GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop produktif dengan performa seimbang untuk kerja dan hiburan sehari-hari. Desain elegan dengan layar FHD yang jernih.</p>
+                        <div class="product-price">Rp 9.000.000</div>
+                        <button class="buy-btn" onclick="viewDescription('ASUS VivoBook 15 Pro', 'https://images.unsplash.com/photo-1544731612-de7f96afe55f?w=400', 'Laptop produktif dengan performa seimbang untuk kerja dan hiburan sehari-hari. Desain elegan dengan layar FHD yang jernih.', {cpu: 'Intel Core i5-1135G7', ram: '8GB DDR4', storage: '512GB SSD', display: '15.6\" FHD', battery: '9 jam', weight: '1.8 kg'}, 9000000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('ASUS VivoBook 15 Pro', 9000000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 16 - LENOVO -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400" alt="Lenovo IdeaPad" class="product-image" id="img3" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img3')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Lenovo IdeaPad 5 Pro</h3>
+                        <p class="product-specs">Intel i5 | 8GB RAM | 256GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop value terbaik dengan build quality Lenovo yang terpercaya. Sempurna untuk mahasiswa dan profesional muda.</p>
+                        <div class="product-price">Rp 9.200.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Lenovo IdeaPad 5 Pro', 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400', 'Laptop value terbaik dengan build quality Lenovo yang terpercaya. Sempurna untuk mahasiswa dan profesional muda.', {cpu: 'Intel Core i5-11300H', ram: '8GB DDR4', storage: '256GB SSD', display: '15.6\" IPS FHD', battery: '10 jam', weight: '1.82 kg'}, 9200000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Lenovo IdeaPad 5 Pro', 9200000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 17 - HP -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1589561084283-930aa7b1ce50?w=400" alt="HP Pavilion" class="product-image" id="img2" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img2')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">HP Pavilion 15 Plus</h3>
+                        <p class="product-specs">AMD Ryzen 5 | 8GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop berkinerja tinggi dengan prosesor Ryzen 5 yang handal. Cocok untuk multitasking dan pekerjaan profesional.</p>
+                        <div class="product-price">Rp 9.500.000</div>
+                        <button class="buy-btn" onclick="viewDescription('HP Pavilion 15 Plus', 'https://images.unsplash.com/photo-1589561084283-930aa7b1ce50?w=400', 'Laptop berkinerja tinggi dengan prosesor Ryzen 5 yang handal. Cocok untuk multitasking dan pekerjaan profesional.', {cpu: 'AMD Ryzen 5 5600H', ram: '8GB DDR4', storage: '512GB SSD', display: '15.6\" FHD', battery: '9 jam', weight: '1.77 kg'}, 9500000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('HP Pavilion 15 Plus', 9500000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 18 - DELL -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="DELL Inspiron" class="product-image" id="img4" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img4')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">DELL Inspiron 15 Plus</h3>
+                        <p class="product-specs">AMD Ryzen 7 | 16GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop bertenaga dengan RAM 16GB untuk multitasking tanpa beban. Prosesor Ryzen 7 memberikan performa konsisten tinggi.</p>
+                        <div class="product-price">Rp 10.500.000</div>
+                        <button class="buy-btn" onclick="viewDescription('DELL Inspiron 15 Plus', 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400', 'Laptop bertenaga dengan RAM 16GB untuk multitasking tanpa beban. Prosesor Ryzen 7 memberikan performa konsisten tinggi.', {cpu: 'AMD Ryzen 7 5700U', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" FHD', battery: '9 jam', weight: '1.8 kg'}, 10500000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('DELL Inspiron 15 Plus', 10500000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 19 - ASUS -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400" alt="ASUS X415" class="product-image" id="img5" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img5')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">ASUS X415 Creator</h3>
+                        <p class="product-specs">Intel i7 | 16GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop creator dengan layar IPS akurat warna dan GPU Intel Iris. Ideal untuk design, fotografi, dan editing video ringan.</p>
+                        <div class="product-price">Rp 11.500.000</div>
+                        <button class="buy-btn" onclick="viewDescription('ASUS X415 Creator', 'https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400', 'Laptop creator dengan layar IPS akurat warna dan GPU Intel Iris. Ideal untuk design, fotografi, dan editing video ringan.', {cpu: 'Intel Core i7-11370H', ram: '16GB DDR4', storage: '512GB SSD NVMe', display: '14\" IPS FHD', battery: '11 jam', weight: '1.4 kg'}, 11500000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('ASUS X415 Creator', 11500000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 20 - HP -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://cdn.mos.cms.futurecdn.net/iEDnuaYDygay8msbiAtZjT.jpg" alt="HP ENVY" class="product-image" id="img6" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img6')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">HP ENVY 15 Pro</h3>
+                        <p class="product-specs">Intel i7 | 16GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop premium dengan desain elegan dan performa tinggi. Cocok untuk profesional yang menginginkan gaya dan performa.</p>
+                        <div class="product-price">Rp 12.000.000</div>
+                        <button class="buy-btn" onclick="viewDescription('HP ENVY 15 Pro', 'https://cdn.mos.cms.futurecdn.net/iEDnuaYDygay8msbiAtZjT.jpg', 'Laptop premium dengan desain elegan dan performa tinggi. Cocok untuk profesional yang menginginkan gaya dan performa.', {cpu: 'Intel Core i7-1165G7', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" FHD', battery: '10 jam', weight: '1.75 kg'}, 12000000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('HP ENVY 15 Pro', 12000000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 21 - LENOVO -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://p2-ofp.static.pub/ShareResource/na/subseries/gallery/lenovo-thinkbook-15-gen-4-02.png" alt="Lenovo ThinkBook" class="product-image" id="img7" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img7')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Lenovo ThinkBook 15</h3>
+                        <p class="product-specs">Intel i7 | 16GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop bisnis berdesain modern dengan keyboard nyaman dan performa stabil. Tahan lama untuk penggunaan profesional intensif.</p>
+                        <div class="product-price">Rp 12.500.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Lenovo ThinkBook 15', 'https://p2-ofp.static.pub/ShareResource/na/subseries/gallery/lenovo-thinkbook-15-gen-4-02.png', 'Laptop bisnis berdesain modern dengan keyboard nyaman dan performa stabil. Tahan lama untuk penggunaan profesional intensif.', {cpu: 'Intel Core i7-1185G7', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" IPS FHD', battery: '10 jam', weight: '1.85 kg'}, 12500000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Lenovo ThinkBook 15', 12500000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 22 - DELL -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://i5.walmartimages.com/seo/Dell-Vostro-15-6-FHD-Business-Laptop-Core-i5-1235U-Beats-i7-7500U-Up-to-4-4GHz-16GB-RAM-512GB-SSD-Windows-11-Pro_8f3229b4-b564-49c9-9a64-abf6938a5034.1a1ce66a784b8cc54ab0fae8a0c9132a.jpeg" alt="DELL Vostro" class="product-image" id="img8" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img8')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">DELL Vostro 15 Pro</h3>
+                        <p class="product-specs">Intel i7 | 16GB RAM | 512GB SSD | Windows 11</p>
+                        <p class="product-description-short">Laptop bisnis terpercaya DELL dengan sekuritas dan manageability yang superior. Ideal untuk perusahaan modern.</p>
+                        <div class="product-price">Rp 13.000.000</div>
+                        <button class="buy-btn" onclick="viewDescription('DELL Vostro 15 Pro', 'https://i5.walmartimages.com/seo/Dell-Vostro-15-6-FHD-Business-Laptop-Core-i5-1235U-Beats-i7-7500U-Up-to-4-4GHz-16GB-RAM-512GB-SSD-Windows-11-Pro_8f3229b4-b564-49c9-9a64-abf6938a5034.1a1ce66a784b8cc54ab0fae8a0c9132a.jpeg', 'Laptop bisnis terpercaya DELL dengan sekuritas dan manageability yang superior. Ideal untuk perusahaan modern.', {cpu: 'Intel Core i7-11800H', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" FHD', battery: '9 jam', weight: '1.9 kg'}, 13000000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('DELL Vostro 15 Pro', 13000000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 23 - ASUS -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/71XkMLayGAL._AC_UF1000,1000_QL80_.jpg" alt="ASUS TUF" class="product-image" id="img9" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img9')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">ASUS TUF Gaming F15</h3>
+                        <p class="product-specs">Intel i7 | RTX 3060 | 16GB RAM | 512GB SSD</p>
+                        <p class="product-description-short">Laptop gaming tangguh dengan military-grade durability dan GPU RTX 3060. Cocok untuk gamer yang serius.</p>
+                        <div class="product-price">Rp 14.500.000</div>
+                        <button class="buy-btn" onclick="viewDescription('ASUS TUF Gaming F15', 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400', 'Laptop gaming tangguh dengan military-grade durability dan GPU RTX 3060. Cocok untuk gamer yang serius.', {cpu: 'Intel Core i7-11800H', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" 144Hz IPS', battery: '8 jam', weight: '2.3 kg'}, 14500000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('ASUS TUF Gaming F15', 14500000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 24 - LENOVO -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://www.greengreenstore.co.uk/cdn/shop/files/Legion5_e0c7cf74-5d93-4068-80da-e88b9efebc92.jpg?v=1687519290&width=1214" alt="Lenovo Legion" class="product-image" id="img11" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img11')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Lenovo Legion 5 Gaming</h3>
+                        <p class="product-specs">AMD Ryzen 7 | RTX 3060 | 16GB RAM | 512GB SSD</p>
+                        <p class="product-description-short">Laptop gaming Lenovo dengan cooling system superior dan thermal management excellent. Performa stabil untuk gaming marathon.</p>
+                        <div class="product-price">Rp 15.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Lenovo Legion 5 Gaming', 'https://images.unsplash.com/photo-1526874649834-efc37e5da6fb?w=400', 'Laptop gaming Lenovo dengan cooling system superior dan thermal management excellent. Performa stabil untuk gaming marathon.', {cpu: 'AMD Ryzen 7 5800H', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" 165Hz IPS', battery: '7 jam', weight: '2.5 kg'}, 15999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Lenovo Legion 5 Gaming', 15999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 25 - HP -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://i5.walmartimages.com/asr/c0943ffb-a536-457d-b1d5-7286023ba429.8ee14d964b777fe1dac06a527afba9a9.jpeg" alt="HP Omen" class="product-image" id="img10" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img10')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">HP Omen 15 Gaming</h3>
+                        <p class="product-specs">Intel i9 | RTX 3070 | 16GB RAM | 512GB SSD</p>
+                        <p class="product-description-short">Laptop gaming high-end dengan RTX 3070 dan prosesor i9 terbaru. Performa ekstrem untuk gaming dan streaming profesional.</p>
+                        <div class="product-price">Rp 16.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('HP Omen 15 Gaming', 'https://images.unsplash.com/photo-1633457637957-caac4d0a611a?w=400', 'Laptop gaming high-end dengan RTX 3070 dan prosesor i9 terbaru. Performa ekstrem untuk gaming dan streaming profesional.', {cpu: 'Intel Core i9-11980HK', ram: '16GB DDR4', storage: '512GB SSD', display: '15.6\" 165Hz IPS', battery: '7 jam', weight: '2.4 kg'}, 16999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('HP Omen 15 Gaming', 16999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 26 - DELL -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/41FNfHTM-aL.jpg" alt="DELL XPS" class="product-image" id="img12" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img12')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">DELL XPS 13 Ultrabook</h3>
+                        <p class="product-specs">Intel i7 | 16GB RAM | 512GB SSD | 13.3\" OLED</p>
+                        <p class="product-description-short">Ultrabook premium dengan layar OLED memukau dan desain bezel minimal. Portabilitas tinggi dengan performa profesional untuk produktivitas maksimal.</p>
+                        <div class="product-price">Rp 17.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('DELL XPS 13 Ultrabook', 'https://images.unsplash.com/photo-1576045587815-fd1a5a0dd80d?w=400', 'Ultrabook premium dengan layar OLED memukau dan desain bezel minimal. Portabilitas tinggi dengan performa profesional.', {cpu: 'Intel Core i7-1280P', ram: '16GB LPDDR5', storage: '512GB SSD', display: '13.3\" OLED', battery: '12 jam', weight: '1.2 kg'}, 17999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('DELL XPS 13 Ultrabook', 17999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 27 - ASUS -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/51uYqytn-xL._SS400_.jpg" alt="ASUS ProArt" class="product-image" id="img13" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img13')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">ASUS ProArt StudioBook</h3>
+                        <p class="product-specs">Intel i7 | RTX 3070 | 32GB RAM | 1TB SSD</p>
+                        <p class="product-description-short">Laptop professional untuk designer, editor, dan content creator. Sertifikasi warna 100% Adobe RGB untuk presisi warna maksimal.</p>
+                        <div class="product-price">Rp 24.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('ASUS ProArt StudioBook', 'https://images.unsplash.com/photo-1589621994519-c90900bc18a9?w=400', 'Laptop professional untuk designer, editor, dan content creator. Sertifikasi warna 100% Adobe RGB untuk presisi warna maksimal.', {cpu: 'Intel Core i7-11800H', ram: '32GB DDR4', storage: '1TB SSD NVMe', display: '15.6\" 4K OLED', battery: '9 jam', weight: '2.1 kg'}, 24999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('ASUS ProArt StudioBook', 24999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 28 - HP -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://m.media-amazon.com/images/I/81gAUIzZ5TL._AC_UF894,1000_QL80_.jpg" alt="HP ZBook" class="product-image" id="img14" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img14')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">HP ZBook 15 Workstation</h3>
+                        <p class="product-specs">Intel i7 | RTX 3080 | 32GB RAM | 1TB SSD</p>
+                        <p class="product-description-short">Workstation profesional untuk 3D rendering, CAD, dan VFX. GPU RTX 3080 dengan sertifikasi ISV untuk stabilitas aplikasi profesional.</p>
+                        <div class="product-price">Rp 29.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('HP ZBook 15 Workstation', ' https://images.unsplash.com/photo-1614613533308-eb5fbd8f2c14?w=400 ', 'Workstation profesional untuk 3D rendering, CAD, dan VFX. GPU RTX 3080 dengan sertifikasi ISV untuk stabilitas aplikasi profesional.', {cpu: 'Intel Core i7-11850H', ram: '32GB ECC DDR4', storage: '1TB SSD', display: '15.6\" 4K IPS', battery: '8 jam', weight: '2.3 kg'}, 29999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('HP ZBook 15 Workstation', 29999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 29 - LENOVO -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6571/6571373_rd.jpg;maxHeight=828;maxWidth=400?format=webp" alt="Lenovo Yoga" class="product-image" id="img15" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img15')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Lenovo Yoga Pro 9i</h3>
+                        <p class="product-specs">Intel i9 | RTX 4090 | 32GB RAM | 1TB SSD</p>
+                        <p class="product-description-short">Flagship laptop 2-in-1 dengan performa maksimal untuk profesional. GPU RTX 4090 dan layar OLED 120Hz untuk pengalaman luar biasa.</p>
+                        <div class="product-price">Rp 39.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('Lenovo Yoga Pro 9i', 'https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=400', 'Flagship laptop 2-in-1 dengan performa maksimal untuk profesional. GPU RTX 4090 dan layar OLED 120Hz untuk pengalaman luar biasa.', {cpu: 'Intel Core i9-12900H', ram: '32GB DDR5', storage: '1TB SSD NVMe', display: '14\" 2.8K OLED 120Hz', battery: '10 jam', weight: '1.6 kg'}, 39999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('Lenovo Yoga Pro 9i', 39999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 31 - MacBook Pro -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400" alt="MacBook Pro" class="product-image" id="img25" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img25')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">MacBook Pro 16" M3 Max</h3>
+                        <p class="product-specs">Apple M3 Max | 18GB RAM | 512GB SSD | macOS</p>
+                        <p class="product-description-short">Laptop premium Apple dengan chip M3 Max untuk performa tinggi dan efisiensi energi. Layar Retina 16 inci dengan color accuracy sempurna untuk creative professionals.</p>
+                        <div class="product-price">Rp 45.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('MacBook Pro 16\" M3 Max', 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400', 'Laptop premium Apple dengan chip M3 Max untuk performa tinggi dan efisiensi energi. Layar Retina 16 inci dengan color accuracy sempurna untuk creative professionals.', {cpu: 'Apple M3 Max', ram: '18GB Unified Memory', storage: '512GB SSD', display: '16\" Liquid Retina XDR', battery: '18 jam', weight: '2.1 kg'}, 45999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('MacBook Pro 16\" M3 Max', 45999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Product 30 - DELL -->
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=400" alt="DELL XPS 15" class="product-image" id="img16" onerror="this.src='https://via.placeholder.com/400x250?text=Gambar+Tidak+Tersedia'">
+                        <button class="change-image-btn" onclick="changeImage('img16')"><i class="fas fa-camera"></i> Ganti Gambar</button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">DELL XPS 15 Workstation</h3>
+                        <p class="product-specs">Intel i9 | RTX 4090 | 64GB RAM | 2TB SSD</p>
+                        <p class="product-description-short">Premium workstation untuk creative professionals tingkat enterprise. Layar 4K OLED dengan color accuracy sempurna untuk color-critical work.</p>
+                        <div class="product-price">Rp 49.999.000</div>
+                        <button class="buy-btn" onclick="viewDescription('DELL XPS 15 Workstation', 'https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=400', 'Premium workstation untuk creative professionals tingkat enterprise. Layar 4K OLED dengan color accuracy sempurna untuk color-critical work.', {cpu: 'Intel Core i9-12900H', ram: '64GB DDR5', storage: '2TB SSD', display: '15.6\" 4K OLED', battery: '9 jam', weight: '2.0 kg'}, 49999000)"><i class="fas fa-info-circle"></i> Lihat Detail</button>
+                        <button class="buy-btn" onclick="addToCart('DELL XPS 15 Workstation', 49999000)" style="background: #27ae60; margin-top: 8px;"><i class="fas fa-shopping-cart"></i> Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <a href="https://wa.me/6285843446725" target="_blank" style="text-decoration: none; color: inherit;">
+                        <i class="fab fa-whatsapp"></i>
+                        <h3>WhatsApp</h3>
+                        <span style="font-size: 0.9rem;">+62 858-4344-6725</span>
+                        <p style="margin-top: 10px; font-size: 0.85rem; color: #999;">Klik untuk menghubungi via WhatsApp</p>
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <a href="https://www.instagram.com/s_sasaaww?igsh=MWRscTlveHVsNGFuZQ==" target="_blank" style="text-decoration: none; color: inherit;">
+                        <i class="fab fa-instagram"></i>
+                        <h3>Instagram</h3>
+                        <span style="font-size: 0.9rem;">@s_sasaaww</span>
+                        <p style="margin-top: 10px; font-size: 0.85rem; color: #999;">Klik untuk ke Instagram kami</p>
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <a href="tel:+6285843446725" style="text-decoration: none; color: inherit;">
+                        <i class="fas fa-phone"></i>
+                        <h3>Telepon</h3>
+                        <span style="font-size: 0.9rem;">0858-4344-6725</span>
+                        <p style="margin-top: 10px; font-size: 0.85rem; color: #999;">Klik untuk menelepon</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Kontak -->
+  <div class="modal" id="contactModal">
+    <div class="modal-card">
+      <h2>Hubungi Kami</h2>
+      <p style="margin: 15px 0;">
+        <b>📱 WhatsApp:</b><br>
+        <a href="https://wa.me/6285843446725" target="_blank" style="color: #25d366; font-weight: bold; text-decoration: none;">+62 858-4344-6725</a>
+      </p>
+      <p style="margin: 15px 0;">
+        <b>📷 Instagram:</b><br>
+        <a href="https://www.instagram.com/s_sasaaww?igsh=MWRscTlveHVsNGFuZQ==" target="_blank" style="color: #E1306C; font-weight: bold; text-decoration: none;">@s_sasaaww</a>
+      </p>
+      <p style="margin: 15px 0;">
+        <b>☎️ Telepon:</b><br>
+        <a href="tel:+6285843446725" style="color: #667eea; font-weight: bold; text-decoration: none;">0858-4344-6725</a>
+      </p>
+      <button class="close-btn" onclick="closeContact()">Tutup</button>
+    </div>
+  </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 TokoLaptop Natasya.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">👋 Hubungi kami melalui WhatsApp atau Instagram untuk pertanyaan lebih lanjut!</p>
+            <div class="social-links">
+                <a href="https://wa.me/6285843446725" target="_blank" title="Hubungi via WhatsApp" style="transition: all 0.3s;">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/s_sasaaww?igsh=MWRscTlveHVsNGFuZQ==" target="_blank" title="Kunjungi Instagram kami" style="transition: all 0.3s;">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <p> Alamat: Jl. semeru klatakan, Tanggul, Jember</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal untuk ganti gambar -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Ganti Gambar Produk</h2>
+            <p>Masukkan URL gambar baru:</p>
+            <input type="text" id="imageUrl" class="image-input" placeholder="https://example.com/image.jpg">
+            <button class="btn" onclick="saveImage()">Simpan Gambar</button>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>🛒 Keranjang Belanja</h2>
+                <span class="close-cart" onclick="closeCart()">&times;</span>
+            </div>
+            <div class="cart-items" id="cartItemsContainer">
+                <div class="cart-empty">Keranjang Anda kosong</div>
+            </div>
+            <div class="cart-total">
+                <div class="cart-total-amount">
+                    <span>Total:</span>
+                    <span id="cartTotalAmount">Rp 0</span>
+                </div>
+                <button class="checkout-btn" onclick="proceedToPayment()">Lanjut ke Pembayaran</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="payment-modal">
+        <div class="payment-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h2 style="color: #667eea;">💳 Metode Pembayaran</h2>
+                <span class="close-cart" onclick="closePayment()" style="cursor: pointer; font-size: 28px;">&times;</span>
+            </div>
+            
+            <div class="payment-summary">
+                <div class="payment-summary-item">
+                    <span>Subtotal:</span>
+                    <span id="paymentSubtotal">Rp 0</span>
+                </div>
+                <div class="payment-summary-item">
+                    <span>Ongkir:</span>
+                    <span id="paymentShipping">Rp 0</span>
+                </div>
+                <div class="payment-summary-total">
+                    <span>Total Pembayaran:</span>
+                    <span id="paymentTotal">Rp 0</span>
+                </div>
+            </div>
+
+            <div class="payment-methods" id="paymentMethods">
+                <!-- COD -->
+                <label class="payment-method" onclick="selectPaymentMethod('cod', this)">
+                    <input type="radio" name="paymentMethod" value="cod" style="cursor: pointer;">
+                    <div class="payment-method-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <div class="payment-method-info">
+                        <div class="payment-method-name">Bayar di Tempat (COD)</div>
+                        <div class="payment-method-desc">Bayar saat barang diterima, aman dan praktis</div>
+                    </div>
+                </label>
+
+                <!-- Bank Transfer -->
+                <label class="payment-method" onclick="selectPaymentMethod('bank', this)">
+                    <input type="radio" name="paymentMethod" value="bank" style="cursor: pointer;">
+                    <div class="payment-method-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="payment-method-info">
+                        <div class="payment-method-name">Transfer Bank</div>
+                        <div class="payment-method-desc">BCA, Mandiri, BNI, BRI</div>
+                    </div>
+                </label>
+
+                <!-- E-Wallet -->
+                <label class="payment-method" onclick="selectPaymentMethod('ewallet', this)">
+                    <input type="radio" name="paymentMethod" value="ewallet" style="cursor: pointer;">
+                    <div class="payment-method-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="payment-method-info">
+                        <div class="payment-method-name">E-Wallet</div>
+                        <div class="payment-method-desc">GCash, OVO, Dana, LinkAja</div>
+                    </div>
+                </label>
+
+                <!-- Credit Card -->
+                <label class="payment-method" onclick="selectPaymentMethod('cc', this)">
+                    <input type="radio" name="paymentMethod" value="cc" style="cursor: pointer;">
+                    <div class="payment-method-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <div class="payment-method-info">
+                        <div class="payment-method-name">Kartu Kredit</div>
+                        <div class="payment-method-desc">Visa, Mastercard, AmEx - Cicilan 0%</div>
+                    </div>
+                </label>
+            </div>
+
+            <button class="confirm-payment-btn" onclick="confirmPayment()">Konfirmasi Pembayaran</button>
+            <button class="cancel-payment-btn" onclick="closePayment()">Kembali</button>
+        </div>
+    </div>
+
+    <!-- Product Description Modal -->
+    <div id="descriptionModal" class="description-modal">
+        <div class="description-content">
+            <div class="description-header">
+                <h2 id="descProductTitle">Nama Produk</h2>
+                <span class="close-description" onclick="closeDescription()">&times;</span>
+            </div>
+            <img id="descProductImage" src="" alt="Product" class="product-full-image">
+            
+            <div class="product-specs-full" id="descProductSpecs">
+                <!-- Specs will be inserted here -->
+            </div>
+
+            <div class="product-description" id="descProductDescription">
+                <!-- Description will be inserted here -->
+            </div>
+
+            <div class="product-price-full" id="descProductPrice">
+                <!-- Price will be inserted here -->
+            </div>
+
+            <!-- Rating and Reviews Section -->
+            <div class="rating-reviews-section">
+                <h3>Rating & Ulasan</h3>
+                <div class="rating-display">
+                    <div class="stars" id="productStars">
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <span class="rating-text" id="ratingText">(0/5) - Belum ada ulasan</span>
+                </div>
+                
+                <div class="reviews-list" id="reviewsList">
+                    <!-- Reviews will be displayed here -->
+                </div>
+                
+                <div class="add-review-section">
+                    <h4>Tambah Ulasan</h4>
+                    <div class="rating-input">
+                        <span>Beri Rating:</span>
+                        <div class="stars-input" id="ratingStars">
+                            <i class="far fa-star" data-rating="1"></i>
+                            <i class="far fa-star" data-rating="2"></i>
+                            <i class="far fa-star" data-rating="3"></i>
+                            <i class="far fa-star" data-rating="4"></i>
+                            <i class="far fa-star" data-rating="5"></i>
+                        </div>
+                    </div>
+                    <textarea id="reviewText" placeholder="Tulis ulasan Anda di sini..." rows="3"></textarea>
+                    <button class="submit-review-btn" onclick="submitReview()">Kirim Ulasan</button>
+                </div>
+            </div>
+
+            <div class="description-action-buttons">
+                <button class="desc-action-btn desc-cart-btn" onclick="addToCartFromDescription()">
+                    <i class="fas fa-shopping-cart"></i> Tambah ke Keranjang
+                </button>
+                <button class="desc-action-btn desc-close-btn" onclick="closeDescription()">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Cart Management Variables
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let selectedPaymentMethod = '';
+        let currentDescProduct = {};
+
+        // Initialize cart display
+        function initCart() {
+            updateCartCount();
+            renderCart();
+        }
+
+        // Add item to cart
+        function addToCart(productName, price) {
+            const existingItem = cart.find(item => item.name === productName);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    name: productName,
+                    price: price,
+                    quantity: 1
+                });
+            }
+            
+            saveCart();
+            updateCartCount();
+            showNotification(`${productName} ditambahkan ke keranjang!`);
+        }
+
+        // Save cart to localStorage
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+
+        // Update cart item quantity
+        function updateItemQuantity(productName, qty) {
+            const item = cart.find(item => item.name === productName);
+            if (item) {
+                item.quantity = Math.max(1, qty);
+                saveCart();
+                renderCart();
+            }
+        }
+
+        // Remove item from cart
+        function removeFromCart(productName) {
+            cart = cart.filter(item => item.name !== productName);
+            saveCart();
+            updateCartCount();
+            renderCart();
+        }
+
+        // Update cart count badge
+        function updateCartCount() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cartCount').textContent = totalItems;
+        }
+
+        // Render cart items
+        function renderCart() {
+            const container = document.getElementById('cartItemsContainer');
+            
+            if (cart.length === 0) {
+                container.innerHTML = '<div class="cart-empty">Keranjang Anda kosong</div>';
+                return;
+            }
+
+            let cartHTML = '';
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                cartHTML += `
+                    <div class="cart-item">
+                        <div class="cart-item-info">
+                            <div class="cart-item-name">${item.name}</div>
+                            <div class="cart-item-price">Rp ${item.price.toLocaleString('id-ID')}</div>
+                        </div>
+                        <div class="cart-item-qty">
+                            <button class="qty-btn" onclick="updateItemQuantity('${item.name}', ${item.quantity - 1})">−</button>
+                            <span style="min-width: 30px; text-align: center;">${item.quantity}</span>
+                            <button class="qty-btn" onclick="updateItemQuantity('${item.name}', ${item.quantity + 1})">+</button>
+                        </div>
+                        <div style="margin-right: 15px; font-weight: bold; color: #667eea;">Rp ${itemTotal.toLocaleString('id-ID')}</div>
+                        <button class="remove-btn" onclick="removeFromCart('${item.name}')">Hapus</button>
+                    </div>
+                `;
+            });
+
+            container.innerHTML = cartHTML;
+            updateCartTotal();
+        }
+
+        // Update cart total
+        function updateCartTotal() {
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            document.getElementById('cartTotalAmount').textContent = `Rp ${total.toLocaleString('id-ID')}`;
+        }
+
+        // Open cart modal
+        function openCart() {
+            document.getElementById('cartModal').style.display = 'block';
+            renderCart();
+        }
+
+        // Close cart modal
+        function closeCart() {
+            document.getElementById('cartModal').style.display = 'none';
+        }
+
+        // Proceed to payment
+        function proceedToPayment() {
+            if (cart.length === 0) {
+                alert('Keranjang belanja Anda kosong!');
+                return;
+            }
+            closeCart();
+            openPayment();
+        }
+
+        // Open payment modal
+        function openPayment() {
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            document.getElementById('paymentSubtotal').textContent = `Rp ${total.toLocaleString('id-ID')}`;
+            document.getElementById('paymentShipping').textContent = `Rp 0`;
+            document.getElementById('paymentTotal').textContent = `Rp ${total.toLocaleString('id-ID')}`;
+            document.getElementById('paymentModal').style.display = 'block';
+        }
+
+        // Close payment modal
+        function closePayment() {
+            document.getElementById('paymentModal').style.display = 'none';
+            selectedPaymentMethod = '';
+        }
+
+        // Select payment method
+        function selectPaymentMethod(method, element) {
+            selectedPaymentMethod = method;
+            // Remove active class from all payment methods
+            document.querySelectorAll('.payment-method').forEach(el => {
+                el.classList.remove('active');
+            });
+            // Add active class to clicked element
+            element.classList.add('active');
+            element.querySelector('input[type="radio"]').checked = true;
+        }
+
+        // Confirm payment
+        function confirmPayment() {
+            if (!selectedPaymentMethod) {
+                alert('Silakan pilih metode pembayaran terlebih dahulu');
+                return;
+            }
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const paymentMethods = {
+                'cod': 'Bayar di Tempat (COD)',
+                'bank': 'Transfer Bank',
+                'ewallet': 'E-Wallet',
+                'cc': 'Kartu Kredit'
+            };
+
+            let cartDetails = cart.map(item => `${item.name} (${item.quantity}x) - Rp ${(item.price * item.quantity).toLocaleString('id-ID')}`).join('%0A');
+            
+            const message = `Halo, saya ingin melakukan pemesanan:%0A%0A${cartDetails}%0A%0ATotal: Rp ${total.toLocaleString('id-ID')}%0A%0AMetode Pembayaran: ${paymentMethods[selectedPaymentMethod]}`;
+            
+            window.open(`https://wa.me/6285843446725?text=${message}`, '_blank');
+            
+            // Record sales data
+            recordSales(cart);
+            
+            // Clear cart after order
+            cart = [];
+            saveCart();
+            updateCartCount();
+            closePayment();
+            
+            showNotification('Pesanan Anda dikirim via WhatsApp. Terima kasih telah berbelanja!');
+        }
+
+        // Record sales data
+        function recordSales(cartItems) {
+            let salesData = JSON.parse(localStorage.getItem('salesData')) || {};
+            let totalSales = parseInt(localStorage.getItem('totalSales')) || 0;
+            
+            cartItems.forEach(item => {
+                if (!salesData[item.name]) {
+                    salesData[item.name] = { quantity: 0, revenue: 0 };
+                }
+                salesData[item.name].quantity += item.quantity;
+                salesData[item.name].revenue += item.price * item.quantity;
+                totalSales += item.quantity;
+            });
+            
+            localStorage.setItem('salesData', JSON.stringify(salesData));
+            localStorage.setItem('totalSales', totalSales);
+            updateSalesDisplay();
+        }
+
+        // Update sales display
+        function updateSalesDisplay() {
+            const totalSales = localStorage.getItem('totalSales') || 0;
+            document.getElementById('totalSales').textContent = totalSales;
+        }
+
+        // Get product sales
+        function getProductSales(productName) {
+            const salesData = JSON.parse(localStorage.getItem('salesData')) || {};
+            return salesData[productName] || { quantity: 0, revenue: 0 };
+        }
+
+        // Update all product sales displays
+        function updateAllProductSales() {
+            const salesData = JSON.parse(localStorage.getItem('salesData')) || {};
+            
+            // Update each product's sales display
+            Object.keys(salesData).forEach(productName => {
+                const safeId = productName.replace(/[^a-zA-Z0-9]/g, '');
+                const salesElement = document.getElementById(`sales-${safeId}`);
+                if (salesElement) {
+                    const quantity = salesData[productName].quantity;
+                    salesElement.textContent = `${quantity} Terjual`;
+                }
+            });
+        }
+
+        // View product description
+        function viewDescription(name, image, description, specs, price) {
+            currentDescProduct = {
+                name: name,
+                image: image,
+                description: description,
+                specs: specs,
+                price: price
+            };
+
+            // Load saved description if exists
+            const savedDescriptions = JSON.parse(localStorage.getItem('productDescriptions')) || {};
+            const displayDesc = savedDescriptions[name] || description;
+
+            document.getElementById('descProductTitle').textContent = name;
+            document.getElementById('descProductImage').src = image;
+            document.getElementById('descProductDescription').textContent = displayDesc;
+            document.getElementById('descProductPrice').textContent = `Rp ${price.toLocaleString('id-ID')}`;
+
+            let specsHTML = '';
+            for (const [key, value] of Object.entries(specs)) {
+                const labels = {
+                    'cpu': 'Prosesor',
+                    'ram': 'RAM',
+                    'storage': 'Penyimpanan',
+                    'display': 'Layar',
+                    'battery': 'Baterai',
+                    'weight': 'Berat'
+                };
+                specsHTML += `
+                    <div class="specs-item">
+                        <span class="specs-label">${labels[key] || key}:</span>
+                        <span class="specs-value">${value}</span>
+                    </div>
+                `;
+            }
+            document.getElementById('descProductSpecs').innerHTML = specsHTML;
+
+            // Load and display ratings and reviews
+            loadProductReviews(name);
+
+            document.getElementById('descriptionModal').style.display = 'block';
+        }
+
+        // Close description modal
+        function closeDescription() {
+            document.getElementById('descriptionModal').style.display = 'none';
+            currentDescProduct = {};
+        }
+
+        // Load product reviews and ratings
+        function loadProductReviews(productName) {
+            const reviews = JSON.parse(localStorage.getItem('productReviews')) || {};
+            const productReviews = reviews[productName] || [];
+            
+            // Calculate average rating
+            let totalRating = 0;
+            productReviews.forEach(review => totalRating += review.rating);
+            const averageRating = productReviews.length > 0 ? (totalRating / productReviews.length).toFixed(1) : 0;
+            
+            // Update rating display
+            updateRatingDisplay(averageRating, productReviews.length);
+            
+            // Display reviews
+            displayReviews(productReviews);
+            
+            // Reset rating input
+            resetRatingInput();
+        }
+
+        // Update rating display
+        function updateRatingDisplay(averageRating, reviewCount) {
+            const stars = document.querySelectorAll('#productStars i');
+            const ratingText = document.getElementById('ratingText');
+            
+            // Fill stars based on average rating
+            const fullStars = Math.floor(averageRating);
+            const hasHalfStar = averageRating % 1 >= 0.5;
+            
+            stars.forEach((star, index) => {
+                if (index < fullStars) {
+                    star.className = 'fas fa-star';
+                } else if (index === fullStars && hasHalfStar) {
+                    star.className = 'fas fa-star-half-alt';
+                } else {
+                    star.className = 'far fa-star';
+                }
+            });
+            
+            ratingText.textContent = reviewCount > 0 ? `(${averageRating}/5) - ${reviewCount} ulasan` : '(0/5) - Belum ada ulasan';
+        }
+
+        // Display reviews
+        function displayReviews(reviews) {
+            const reviewsList = document.getElementById('reviewsList');
+            
+            if (reviews.length === 0) {
+                reviewsList.innerHTML = '<p style="color: #999; text-align: center;">Belum ada ulasan untuk produk ini.</p>';
+                return;
+            }
+            
+            let reviewsHTML = '';
+            reviews.forEach(review => {
+                const date = new Date(review.date).toLocaleDateString('id-ID');
+                reviewsHTML += `
+                    <div class="review-item">
+                        <div class="review-header">
+                            <div class="review-rating">
+                                ${'★'.repeat(review.rating)}${'☆'.repeat(5 - review.rating)}
+                            </div>
+                            <div class="review-date">${date}</div>
+                        </div>
+                        <div class="review-text">${review.text}</div>
+                    </div>
+                `;
+            });
+            
+            reviewsList.innerHTML = reviewsHTML;
+        }
+
+        // Reset rating input
+        function resetRatingInput() {
+            const stars = document.querySelectorAll('#ratingStars i');
+            stars.forEach(star => {
+                star.className = 'far fa-star';
+                star.classList.remove('active');
+            });
+            document.getElementById('reviewText').value = '';
+        }
+
+        // Handle star rating input
+        document.addEventListener('DOMContentLoaded', function() {
+            const ratingStars = document.getElementById('ratingStars');
+            if (ratingStars) {
+                ratingStars.addEventListener('click', function(e) {
+                    if (e.target.tagName === 'I') {
+                        const rating = parseInt(e.target.getAttribute('data-rating'));
+                        setRatingStars(rating);
+                    }
+                });
+            }
+        });
+
+        // Set rating stars
+        function setRatingStars(rating) {
+            const stars = document.querySelectorAll('#ratingStars i');
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.className = 'fas fa-star active';
+                } else {
+                    star.className = 'far fa-star';
+                    star.classList.remove('active');
+                }
+            });
+        }
+
+        // Submit review
+        function submitReview() {
+            const ratingStars = document.querySelectorAll('#ratingStars i.active');
+            const reviewText = document.getElementById('reviewText').value.trim();
+            
+            if (ratingStars.length === 0) {
+                alert('Silakan beri rating terlebih dahulu!');
+                return;
+            }
+            
+            if (reviewText === '') {
+                alert('Silakan tulis ulasan Anda!');
+                return;
+            }
+            
+            const rating = ratingStars.length;
+            const review = {
+                rating: rating,
+                text: reviewText,
+                date: new Date().toISOString()
+            };
+            
+            // Save review
+            const reviews = JSON.parse(localStorage.getItem('productReviews')) || {};
+            if (!reviews[currentDescProduct.name]) {
+                reviews[currentDescProduct.name] = [];
+            }
+            reviews[currentDescProduct.name].push(review);
+            localStorage.setItem('productReviews', JSON.stringify(reviews));
+            
+            // Reload reviews
+            loadProductReviews(currentDescProduct.name);
+            
+            showNotification('Ulasan Anda telah dikirim!');
+        }
+
+        // Add to cart from description modal
+        function addToCartFromDescription() {
+            if (Object.keys(currentDescProduct).length > 0) {
+                addToCart(currentDescProduct.name, currentDescProduct.price);
+                closeDescription();
+            }
+        }
+
+        // Show notification
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #27ae60;
+                color: white;
+                padding: 15px 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+                z-index: 3000;
+                animation: slideIn 0.3s ease-out;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease-out';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+
+        // Add animation styles
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from {
+                    transform: translateX(400px);
+                    opacity: 0;
+                }
+                to {
+                    transform: translateX(0);
+                    opacity: 1;
+                }
+            }
+            @keyframes slideOut {
+                from {
+                    transform: translateX(0);
+                    opacity: 1;
+                }
+                to {
+                    transform: translateX(400px);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Function to open contact modal
+        function openContact() {
+            document.getElementById('contactModal').style.display = 'block';
+        }
+
+        // Function to close contact modal
+        function closeContact() {
+            document.getElementById('contactModal').style.display = 'none';
+        }
+
+        // Function for WhatsApp contact
+        function contactWhatsApp(product) {
+            const message = `Halo, saya tertarik dengan ${product}. Bisa beri info lebih lanjut?`;
+            const url = `https://wa.me/6285843446725?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // Change product image
+        let currentImgId;
+        function changeImage(imgId) {
+            document.getElementById('imageModal').style.display = 'block';
+            currentImgId = imgId;
+        }
+
+        function closeModal() {
+            document.getElementById('imageModal').style.display = 'none';
+        }
+
+        function saveImage() {
+            const url = document.getElementById('imageUrl').value;
+            if (url) {
+                document.getElementById(currentImgId).src = url;
+                closeModal();
+            }
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const imageModal = document.getElementById('imageModal');
+            const logoModal = document.getElementById('logoModal');
+            const contactModal = document.getElementById('contactModal');
+            const cartModal = document.getElementById('cartModal');
+            const paymentModal = document.getElementById('paymentModal');
+            const descriptionModal = document.getElementById('descriptionModal');
+            const editDescModal = document.getElementById('editDescModal');
+
+            if (event.target == imageModal) {
+                imageModal.style.display = 'none';
+            }
+            if (event.target == logoModal) {
+                logoModal.style.display = 'none';
+            }
+            if (event.target == contactModal) {
+                contactModal.style.display = 'none';
+            }
+            if (event.target == cartModal) {
+                cartModal.style.display = 'none';
+            }
+            if (event.target == paymentModal) {
+                paymentModal.style.display = 'none';
+            }
+            if (event.target == descriptionModal) {
+                descriptionModal.style.display = 'none';
+            }
+        }
+
+        // Initialize cart on page load
+        window.addEventListener('load', function() {
+            initCart();
+            initVisitorCounter();
+        });
+
+        // Visitor counter function
+        function initVisitorCounter() {
+            let visitorCount = localStorage.getItem('visitorCount');
+            if (visitorCount === null) {
+                visitorCount = 0;
+            } else {
+                visitorCount = parseInt(visitorCount);
+            }
+            visitorCount++;
+            localStorage.setItem('visitorCount', visitorCount);
+            document.getElementById('visitorCount').textContent = visitorCount;
+            updateSalesDisplay();
+            updateAllProductSales();
+        }
+    </script>
+
+</body>
+</html>
